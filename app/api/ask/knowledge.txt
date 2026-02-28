@@ -1,0 +1,4 @@
+This project uses Redis for caching session data.
+Authentication is handled using JWT tokens.
+The backend is built with Node.js and Express.
+Database used is MongoDB.
